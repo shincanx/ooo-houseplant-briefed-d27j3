@@ -1,0 +1,6 @@
+Bounty slug: u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e
+Bounty: The Funniest Out-of-Office Reply for New Year's Day (make.fun, GitHub-backed, deadline 2026-12-27T22:50Z)
+
+Brief: Write the funniest out-of-office reply for New Year's Day as a one-sentence entry. Title: "The Houseplant Has Been Briefed". Entry text final, exactly one sentence: "Out of office for New Year's Day: I'm not checking email, but my houseplant has been briefed and is taking this very seriously."
+
+Build a stdlib-only main.py that writes the entry text exactly, one line, to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output), plus README.md with the three live make.fun badges linked to the bounty page, an MIT LICENSE, and this prompt.txt. Verify the output, make a genuine revision edit without changing the entry text, verify again, and commit locally. Do not create the GitHub repo or push; the coordinator handles that sequentially. Do not submit.
